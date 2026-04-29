@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Samruddhi Chavan Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #1c1c1c;
+    color: #e0e0e0;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    text-align: center;
+    padding: 50px 20px;
+}
+
+header img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    border: 4px solid #d1d1d1;
+    margin-bottom: 12px;
+}
+
+header h1 {
+    font-size: 34px;
+    letter-spacing: 1px;
+}
+
+header p {
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+/* NAVBAR */
+nav {
+    background: #111;
+    padding: 14px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: #ccc;
+    margin: 10px 18px;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #4da8da;
+}
+
+/* SECTIONS */
+section {
+    max-width: 900px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+h2 {
+    color: #4da8da;
+    margin-bottom: 20px;
+    border-left: 5px solid #4da8da;
+    padding-left: 10px;
+}
+
+/* CARD */
+.card {
+    background: #2a2a2a;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.5);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* SKILLS */
+.progress {
+    background: #444;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 18px;
+}
+
+.progress-bar {
+    height: 10px;
+    background: linear-gradient(to right, #4da8da, #0077b6);
+    animation: fill 2s forwards;
+}
+
+@keyframes fill {
+    from { width: 0; }
+    to { width: var(--level); }
+}
+
+/* BUTTONS */
+.btn {
+    text-decoration: none;
+    color: #fff;
+    background: #0077b6;
+    padding: 5px 12px;
+    border-radius: 6px;
+    font-size: 14px;
+    margin-left: 8px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #005f8a;
+}
+
+/* LIST */
+ul li {
+    margin-bottom: 10px;
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    color: #aaa;
+    text-align: center;
+    padding: 18px;
+    font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="sam.png" alt="Samruddhi Chavan Profile Photo">
+    <h1>Samruddhi Chavan</h1>
+    <p>ENTC Engineering Student</p>
+    <p>MITAOE Alandi, Pune</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#certificates">Certificates</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <div class="card">
+        <h2>About Me</h2>
+        <p>
+            I am Samruddhi Chavan, an Electronics and Telecommunication Engineering undergraduate
+            at MIT Academy of Engineering, Alandi.
+        </p>
+        <p>
+            I am passionate about electronics, networking, and programming. I enjoy learning new
+            technologies and implementing them through practical projects. I am a focused and
+            enthusiastic learner aiming to build a strong technical career.
+        </p>
+    </div>
+</section>
+
+<section id="education">
+    <div class="card">
+        <h2>Education</h2>
+        <ul>
+            <li><b>B.Tech (ENTC)</b> – MITAOE, Pune (Pursuing)</li>
+            <li><b>12th</b> – Shramik Jr. College – 80%</li>
+            <li><b>10th</b> – B.G.P Sahyadri Vidyalaya – 88%</li>
+        </ul>
+    </div>
+</section>
+
+<section id="skills">
+    <div class="card">
+        <h2>Skills</h2>
+
+        <p>Python</p>
+        <div class="progress"><div class="progress-bar" style="--level:60%;"></div></div>
+
+        <p>HTML & CSS</p>
+        <div class="progress"><div class="progress-bar" style="--level:75%;"></div></div>
+
+        <p>Electronics Basics</p>
+        <div class="progress"><div class="progress-bar" style="--level:70%;"></div></div>
+
+        <p>Networking (Cisco)</p>
+        <div class="progress"><div class="progress-bar" style="--level:65%;"></div></div>
+    </div>
+</section>
+
+<section id="certificates">
+    <div class="card">
+        <h2>Certificates</h2>
+        <ul>
+            <li>
+                <b>NASSCOM</b> – Skill Development Program
+                <a class="btn" href="NASSCOM CERTIFICATE (1) - Copy.pdf" target="_blank">View</a>
+                <a class="btn" href="NASSCOM CERTIFICATE (1) - Copy.pdf" download>Download</a>
+            </li>
+            <li>
+                <b>Cisco</b> – Networking Fundamentals
+                <a class="btn" href="Cisco 2 certificate.pdf" target="_blank">View</a>
+                <a class="btn" href="Cisco 2 certificate.pdf" download>Download</a>
+            </li>
+            <li>
+                <b>Antropic</b> – Online Course
+                <a class="btn" href="Antropic.pdf" target="_blank">View</a>
+                <a class="btn" href="Antropic.pdf" download>Download</a>
+            </li>
+        </ul>
+    </div>
+</section>
+
+<section id="projects">
+    <div class="card">
+        <h2>Projects</h2>
+        <p>• Portfolio Website – HTML & CSS</p>
+        <p>• Mini Electronics Project</p>
+        <p>• Python Beginner Programs</p>
+        <P>• Networking Lab Assignments</P>
+        <P>• Ollama Project</P>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="card">
+        <h2>Contact</h2>
+        <p><b>Location:</b> Alandi, Pune</p>
+        <p><b>Phone:</b>9834xxxxxx</p>
+        <p><b>Email:</b>samruddhichavan@gmail.com</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Samruddhi Chavan | Portfolio</p>
+</footer>
+
+</body>
+</html>
